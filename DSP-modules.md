@@ -1,4 +1,4 @@
-## x1 DSP modules
+## --- x1 DSP modules ---
 ### Constant
 * [[x1_constant]]
 ### Logic

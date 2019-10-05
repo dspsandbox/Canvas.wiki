@@ -10,7 +10,12 @@
 * [[x1_switch]]
 ### Port
 * [[x1_in(i)]]
-* [[x1_out(i)]]
 * [[x1_led(i)]]
+* [[x1_out(i)]]
+### Timing
+* [[x1_delay1Clk]]
+* [[x1_delayVariable]]
+* [[x1_sampleHold]]
+
 
 

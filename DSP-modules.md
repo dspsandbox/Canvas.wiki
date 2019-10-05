@@ -9,8 +9,8 @@
 * [[x1_or]]
 * [[x1_switch]]
 ### Port
-* [[x1_in\<i>]]
-* [[x1_out\<i>]]
-* [[x1_led\<i>]]
+* [[x1_in(i)]]
+* [[x1_out(i)]]
+* [[x1_led(i)]]
 
 

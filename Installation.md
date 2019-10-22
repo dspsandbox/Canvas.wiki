@@ -1,9 +1,9 @@
 ### 1. Canvas
-Download or clone the Canvas Github project under 
+Download or clone the Canvas Github project 
 [here](https://github.com/dspsandbox/Canvas).
 ### 2. LTspice
-Install the free circuit simulator: 
-[LTspice installer](https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html)
+Install the free circuit simulator [here](https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html).
+
 Note that LTspice is only available for Windows and Mac OS, but you can run in under Linux by using [Wine](https://www.winehq.org/). 
 ### 3. Python
 The Canvas GUI runs on Python 2 or Python 3 (recommended). It is advantageous to download Python through an Anaconda distribution as it already includes most of the required side libraries. You can download the installer [here](https://www.anaconda.com/distribution/).

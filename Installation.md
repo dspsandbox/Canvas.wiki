@@ -1,6 +1,6 @@
 ### Canvas
 Download or clone the Canvas Github project under: 
-[https://github.com/dspsandbox/Canvas][Canvas source)
+[https://github.com/dspsandbox/Canvas](Canvas source)
 ### LTspice
 Install the free circuit simulator: 
 [https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html](LTspice installer)

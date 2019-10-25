@@ -8,6 +8,14 @@ After installing the electronics simulator, it is important to include the Canva
 
 [[images/LTSpiceDir.png]]
 
-* Open the LTspice subdirectory and copy the contanined folder (_Canvas_) into the above found _sym_ directory.
+* Open the LTspice subdirectory and copy the contained folder (_Canvas_) into the above found _sym_ directory.
 
 [[images/LTSpiceCanvasDir.png]]
+
+* Close LTspice. 
+
+* Open LTspice, start a new schematic, press _F2_ and verify that _Canvas_ appears in the symbols (_sym_) folder.  
+
+[[images/LTSpiceSymOK.png]]
+
+

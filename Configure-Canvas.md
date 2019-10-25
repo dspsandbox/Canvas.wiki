@@ -8,6 +8,8 @@ After installing the electronics simulator, it is important to include the Canva
 
 [[images/LTSpiceDir.png]]
 
+
+
 * LTspice is ready !
 
 
@@ -26,4 +28,5 @@ After installing the electronics simulator, it is important to include the Canva
 
 [[images/LTSpiceSymOK.png]]
 
+## 2. Configure GUI
 

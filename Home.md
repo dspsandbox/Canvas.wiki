@@ -1,8 +1,9 @@
 # Canvas wiki
 ## First steps...
 * [[Installation]] 
-* [[Configure Canvas]] 
-* [[Request a workspace]]
+* [[Registration]]
+* [[Configure LTspice]] 
+* [[Start the Python GUI]] 
 * [[My first DPS design]]
 
 ## Documentation

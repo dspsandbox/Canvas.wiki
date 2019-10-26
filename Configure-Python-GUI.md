@@ -20,5 +20,5 @@ Follow the steps bellow to configure the default settings:
 
 [[images/Configure-Python-GUI/defaultSettings.png]]
 
-* **Final remark.** Note that the entries are saved as plain text and are not encrypted. While this is not a problem for most applications, feel free to leave empty specific entries of the _defaultSettings.xml_ file. 
+* **Final remark.** Note that the entries are saved as plain text and are not encrypted. While this is not a problem for most applications, feel free to leave empty specific configuration parameters of the _defaultSettings.xml_ file. 
   

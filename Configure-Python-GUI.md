@@ -3,8 +3,8 @@ These are the server, workspace and FPGA parameters needed for Canvas:
 
 **SERVER IP**: 82.223.15.170  
 **SERVER PORT**: 5000  
-**WOKSPACE ID**: See [[Registration]].  
-**WOKSPACE KEY**: See [[Registration]].  
+**WORKSPACE ID**: See [[Registration]].  
+**WORKSPACE KEY**: See [[Registration]].  
 **FPGA IP**: IP address of your Redpitaya.  
 **FPGA PORT**: 22 (default SSH port)  
 **FPGA USER**: root (default)  
@@ -20,4 +20,5 @@ Follow the steps bellow to configure the default settings:
 * Set the configuration parameters. The resulting XML file will look like:
 [[images/Configure-Python-GUI/defaultSettings.png]]
 
-### From within the Python GUI
+* **Final remark.** Note that the entries are saved as plain text and are not encrypted. While this is not a problem for most applications, feel free to leave empty any entry that you do want to be stored. 
+  

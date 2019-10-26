@@ -1,0 +1,3 @@
+The automatic NET, VHDL creation, as well as synthesis and implementation require connectivity to the remote Canvas Server. Every Canvas user (client) has an assigned _workspace_ on the server, where the automatic code generation is performed. In order to use Canvas and get an assigned workspace, a free registration is required. 
+
+Please register and get your workspace credentials [here](https://www.dspsandbox.org/canvas-registration).

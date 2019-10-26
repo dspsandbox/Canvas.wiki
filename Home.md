@@ -4,7 +4,7 @@ Welcome to the DSPsandbox-Canvas wiki!
 * [[Installation]] 
 * [[Registration]]
 * [[Configure LTspice]] 
-* [[Configure Python GUI]] (optional)
+* [[Configure Python GUI]]
 * [[My first DPS design]]
 
 ## Documentation

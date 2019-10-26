@@ -8,7 +8,7 @@ Let's get started with a simple DSP design, which blinks the 8 LEDs your the Red
 ### Create a new project  
 * Choose the option _New_.
 
-[\images\My-first-DSP-design\newProject.png]
+[[\images\My-first-DSP-design\newProject.png]]
 
 * Select the location and name of the design. Canvas automatically generates a containing directory. Note that the project name should include _.prj_ termination, i.e. _projectName.prj_. If this is not the case, the _.prj_ 
  termination will be added automatically. 

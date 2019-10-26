@@ -12,7 +12,7 @@ These are the server, workspace and FPGA parameters needed for the Canvas Python
 |**FPGA USER** | root (default) | 
 |**FPGA PWD** | root (default) | 
 
-# Set default configuration parameters
+# Set default configuration parameters (optional)
 
 The Python GUI allows to load default settings. This avoids remembering credentials and IP addresses for future DSP designs.
 

@@ -12,13 +12,13 @@ These are the server, workspace and FPGA parameters needed for Canvas:
 
 # Set default configuration parameters
 
-The Python GUI allows to save default Server and FPGA settings. This avoids remembering credentials and IP addresses for future DSP designs.
+The Python GUI allows to define default settings. This avoids remembering credentials and IP addresses for future DSP designs.
 
 Follow the steps bellow to configure the default settings: 
-### Without opening the Python GUI
-* Navigate from the downloaded Canvas master directory to _Python_GUI/Resources/Settings_ and open _defaultSettings.xml_
+* Navigate from the downloaded Canvas master directory to _Python_GUI/Resources/Settings_ and open _defaultSettings.xml_.
 * Set the configuration parameters. The resulting XML file will look like:
+
 [[images/Configure-Python-GUI/defaultSettings.png]]
 
-* **Final remark.** Note that the entries are saved as plain text and are not encrypted. While this is not a problem for most applications, feel free to leave empty any entry that you do want to be stored. 
+* **Final remark.** Note that the entries are saved as plain text and are not encrypted. While this is not a problem for most applications, feel free to leave empty specific entries of the _defaultSettings.xml_ file. 
   

@@ -15,7 +15,7 @@ Let's get started with a simple DSP design, which blinks the 8 LEDs your the Red
 
 [[images/My-first-DSP-design/projectName.png]]
 
-### Configure server and FPGA settings.
+### Enter server and FPGA settings
 The _SERVER_ and _FPGA_ tags are used to switch between both GUI functionalities. Please check [[Configure Python GUI]] for their settings. There, you also find instructions on how to define your default settings. 
 
 * Under _SERVER_ you can set the server (IP and Port) and workspace (Id and Key) configurations. 
@@ -28,7 +28,14 @@ The _SERVER_ and _FPGA_ tags are used to switch between both GUI functionalities
 
 * Alternatively, **load directly the default settings** by using _Settings-> Load default_ in the Navigation menu.
 
+### Verify connectivity and credentials
 
+* Under _SERVER_ press the button _Verify_. If the provided settings are correct, the following message should appear:
 
+[[images/My-first-DSP-design/verifyServer.png ]] 
+
+* Under _FPGA_ press the button _Verify_. If the provided settings are correct, the following message should appear:
+
+[[images/My-first-DSP-design/verifyServer.png ]] 
 
 

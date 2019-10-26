@@ -22,7 +22,7 @@ The _SERVER_ and _FPGA_ tags are used to switch between both GUI functionalities
 
 [[images/My-first-DSP-design/settingsServer.png]] 
 
-* Similarly, under _FPGA_ you can set set the device IP and Port and SSH credentials, i.e. User (U) and Password (P).
+* Similarly, under _FPGA_ you can set the device IP, Port and SSH credentials, i.e. User (U) and Password (P).
 
 [[images/My-first-DSP-design/settingsFPGA.png ]]
 

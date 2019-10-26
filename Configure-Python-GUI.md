@@ -1,5 +1,5 @@
 # Configuration parameters
-These are the server, workspace and FPGA parameters needed for the Canvas Python GUI. In your future DSP designs (e.g. [[My first DSP design]]) you will have to provide them manually to the GUI or by loading your default settings (optional, see below).
+These are the server, workspace and FPGA parameters needed for the Canvas Python GUI. In your future DSP designs (e.g. [[My first DSP design]]) you will have to provide them manually or by loading your default settings (optional, see below).
 
 | Parameter  | Value |
 | --- | --- |

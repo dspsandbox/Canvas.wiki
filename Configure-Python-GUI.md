@@ -1,10 +1,11 @@
 # Configuration parameters
 These are the server, workspace and FPGA parameters needed for Canvas:
-
-**SERVER IP**:   82.223.15.170  
-**SERVER PORT**: 5000  
-**WORKSPACE ID**: See [[Registration]].  
-**WORKSPACE KEY**: See [[Registration]].  
+| Parameter  | Value |
+| --- | --- |
+|**SERVER IP** |   82.223.15.170|  
+|**SERVER PORT**| 5000|  
+|**WORKSPACE ID**| See [[Registration]] |  
+**WORKSPACE KEY** | See [[Registration]] |  
 **FPGA IP**: IP address of your Redpitaya.  
 **FPGA PORT**: 22 (default SSH port)  
 **FPGA USER**: root (default)  

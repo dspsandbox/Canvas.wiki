@@ -1,4 +1,3 @@
-# Canvas wiki
 ## First steps...
 * [[Installation]] 
 * [[Registration]]

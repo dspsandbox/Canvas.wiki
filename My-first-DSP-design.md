@@ -36,6 +36,6 @@ The _SERVER_ and _FPGA_ tags are used to switch between both GUI functionalities
 
 * Under _FPGA_ press the button _Verify_. If the provided settings are correct, the following message should appear:
 
-[[images/My-first-DSP-design/verifyServer.png ]] 
+[[images/My-first-DSP-design/verifyFPGA.png ]] 
 
 

@@ -1,7 +1,7 @@
 # Configuration parameters
 These are the server, workspace and FPGA parameters needed for Canvas:
 
-**SERVER IP**: 82.223.15.170  
+**SERVER IP**:   82.223.15.170  
 **SERVER PORT**: 5000  
 **WORKSPACE ID**: See [[Registration]].  
 **WORKSPACE KEY**: See [[Registration]].  

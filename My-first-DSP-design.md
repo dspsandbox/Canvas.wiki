@@ -23,3 +23,5 @@ The _SERVER_ and _FPGA_ tags are used to switch between both GUI functionalities
 
 Please check [[Configure Python GUI]] when configuring the server and FPGA settings. There you will also find instructions on how to define your default settings. 
 
+[[images/My-first-DSP-design/settingsServer.png]] [[images/My-first-DSP-design/settingsGUI.png]]
+

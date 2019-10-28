@@ -45,7 +45,7 @@ The _SERVER_ and _FPGA_ tags are used to switch between both GUI functionalities
 
 [[images/My-first-DSP-design/emptyLTspice.png ]] 
 
-# Edit _mainCircuit.asc_
+### Edit _mainCircuit.asc_
 
 
 

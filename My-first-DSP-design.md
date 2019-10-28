@@ -67,7 +67,14 @@ The first element we need is a counter. This is achieved as follows:
 
 [[images/My-first-DSP-design/counterLTspice.png ]] 
 
+* (Optional). Assign an instance name to the _x32_const_ and _x1_const_ blocks. In the figure bellow we show how we set the instance name of the 32 bit constant to _increment_. Select the instance name to be visible. **IMPORTANT: Do ONLY change the InstName attribute**.
 
+[[images/My-first-DSP-design/setConstNameLTspice.png ]] 
+
+* (Optional). Move (_F7_) the instance name to a convenient location. You can change the fontsize, justification... by right clicking on the instance name. 
+
+[[images/My-first-DSP-design/setNamesLTspice.png ]] 
+  
 
 
 

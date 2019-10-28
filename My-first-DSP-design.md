@@ -75,13 +75,15 @@ The first element we need is a counter. This is achieved as follows:
 
 [[images/My-first-DSP-design/setNamesLTspice.png ]] 
  
-We now add the logic that return the sign of the counter, a not gate and the LEDs:
+We now add the logic that returns the sign of the counter, a not gate and the LEDs:
 * Add new component (_F2_): select _Canvas/x32/Logic/x32_sign_ and press _OK_. 
 * Add new component (_F2_): select _Canvas/x32/Logic/x1_not_ and press _OK_.
-* Add new component (_F2_): select _Canvas/x32/Port/x1_led\<i\>_ where <i>=0-7 and press _OK_.
+* Add new component (_F2_): select _Canvas/x32/Port/x1_led\<i\>_ where \<i\>=0-7 and press _OK_.
 * Move (_F7_) and wire (_F3_) them together as shown bellow:
 
 [[images/My-first-DSP-design/fullSchematicLTspice.png ]] 
+
+### Server requests
 
 
 

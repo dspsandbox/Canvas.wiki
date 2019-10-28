@@ -41,11 +41,22 @@ The _SERVER_ and _FPGA_ tags are used to switch between both GUI functionalities
 ### Open  _mainCircuit.asc_
 * Open the project directory by clicking _Project->Inspect Project Directory_ in the Navigation menu.
 * Open de directory _Input_. 
-* Open _mainCircuit.asc_ with LTspice. You will see a blank schematics:
+* Open _mainCircuit.asc_ with LTspice. You will see a blank schematic:
 
 [[images/My-first-DSP-design/emptyLTspice.png ]] 
 
 ### Edit _mainCircuit.asc_
+These are the most used LTspice shortcuts when drawing a Canvas DSP design:
+
+|Action|Key|
+|---|---|
+|New component|_F2_|
+|Draw wire|_F3_|
+|Delete|_F5_|
+|Duplicate|_F6_|
+|Move|_F7_|
+|Drag|_F8_|
+
 
 
 

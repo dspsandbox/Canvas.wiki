@@ -38,4 +38,14 @@ The _SERVER_ and _FPGA_ tags are used to switch between both GUI functionalities
 
 [[images/My-first-DSP-design/verifyFPGA.png ]] 
 
+### Open  _mainCircuit.asc_
+* Open the project directory by clicking _Project->Inspect Project Directory_ in the Navigation menu.
+* Open de directory _Input_. 
+* Open _mainCircuit.asc_ with LTspice. You will see a blank schematics:
+
+[[images/My-first-DSP-design/emptyLTspice.png ]] 
+
+# Edit _mainCircuit.asc_
+
+
 

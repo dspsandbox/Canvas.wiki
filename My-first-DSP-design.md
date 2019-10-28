@@ -84,8 +84,12 @@ We now add the logic that returns the sign of the counter, a not gate and the LE
 [[images/My-first-DSP-design/fullSchematicLTspice.png ]] 
 
 ### Server requests
+* Under _SERVER_ verify that _Request NET/VHDL_ and _Request SYNTH/IMPL_ are checked.
+* Click _RUN SELECTED_.
 
-
+Since this design is already saved in the Canvas database, the whole procedure should not exceed 5s After successful completion the following Log message appears:
+ 
+[[images/My-first-DSP-design/serverRequest.png ]] 
 
 
 

@@ -56,6 +56,21 @@ These are the most used LTspice shortcuts when drawing a Canvas DSP design:
 |Duplicate|_F6_|
 |Move|_F7_|
 |Drag|_F8_|
+|Exit selection|_Esc_|
+
+The first element we need is a counter. This is achieved as follows: 
+
+* Add new component (_F2_): select _Canvas/x32/Arithmetic/x32_add_ and press _OK_. 
+* Add new component (_F2_): select _Canvas/x32/Constant/x32_const_ and press _OK_. 
+* Add new component (_F2_): select _Canvas/x1/Constant/x1_const_ and press _OK_. 
+* Move (_F7_) and wire (_F3_) them together as shown bellow:
+
+[[images/My-first-DSP-design/counterLTspice.png ]] 
+
+
+
+
+
 
 
 

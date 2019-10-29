@@ -89,7 +89,7 @@ We now add the logic that returns the sign of the counter, a not gate and the LE
 
 Since this design is already saved in the Canvas database, the whole procedure should not exceed 5s. After successful completion the following Log message appears:
  
-[[images/My-first-DSP-design/serverRequest.png ]] 
+[[images/My-first-DSP-design/runServer.png ]] 
 
 ### FPGA requests
 Under _FPGA_:
@@ -103,5 +103,14 @@ Under _FPGA_:
 
 [[images/My-first-DSP-design/setX32Const.png ]]
 
-* Verify that _Auto load after PS boot_ is set to _ON_. This option is used to automatically load constants and bitstream at boot (e.g. after a power failure).
+* Verify that _Auto load after PS boot_ is set to _ON_. This option is used to automatically load constants and bitstream at boot of the device (e.g. after a power failure).
 
+[[images/My-first-DSP-design/autoLoad.png ]]
+
+* Verify that _Config. FPGA_, _Load bitstream_ and _Load constants_ are checked.
+
+* Click _RUN SELECTED_.
+
+After successful completion the following Log message appears:
+
+[[images/My-first-DSP-design/runFPGA.png ]] 

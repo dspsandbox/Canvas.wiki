@@ -94,6 +94,22 @@ Since this design is already saved in the Canvas database, the whole procedure s
  
 [[images/My-first-DSP-design/runServer.png ]] 
 
+* (Optional). Inspect the project directory by clicking _Project->Inspect Project Directory_ in the Navigation menu. You will see that besides the _Input_ directory you have:
+    - NET_input: contains the .net file corresponding to your input design. 
+    - NET_parsed: contains the parsed .net file corresponding to your input design. In _connectionTable.txt_ the renamed instances are listed.
+    - VHDL: contains the automatically generated VHDL DSP module.
+    - NET_input: contains the .net file corresponding to your input design.
+    - Zynq_PS: contains the log files of synthesis and implementation as well as the generated bitstream.
+
+
+
+
+
+
+ 
+
+[[images/My-first-DSP-design/projectOutput.png ]] 
+
 ### FPGA requests
 Under _FPGA_:
 

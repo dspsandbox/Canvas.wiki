@@ -43,7 +43,7 @@ The _SERVER_ and _FPGA_ tags are used to switch between both GUI functionalities
 
 ### Open  _mainCircuit.asc_
 * Open the project directory by clicking _Project->Inspect Project Directory_ in the Navigation menu.
-* Open de directory _Input_. 
+* Open the directory _Input_. 
 * Open _mainCircuit.asc_ with LTspice. You will see a blank schematic:
 
 [[images/My-first-DSP-design/emptyLTspice.png ]] 
@@ -96,17 +96,9 @@ Since this design is already saved in the Canvas database, the whole procedure s
 
 * (Optional). Inspect the project directory by clicking _Project->Inspect Project Directory_ in the Navigation menu. You will see that besides the _Input_ directory you have:
     - NET_input: contains the .net file corresponding to your input design. 
-    - NET_parsed: contains the parsed .net file corresponding to your input design. In _connectionTable.txt_ the renamed instances are listed.
+    - NET_parsed: contains the parsed .net file, a sorted version of the previous .net file with unique instance names. The renamed instances are listed in _connectionTable.txt_.
     - VHDL: contains the automatically generated VHDL DSP module.
-    - NET_input: contains the .net file corresponding to your input design.
     - Zynq_PS: contains the log files of synthesis and implementation as well as the generated bitstream.
-
-
-
-
-
-
- 
 
 [[images/My-first-DSP-design/projectOutput.png ]] 
 
@@ -118,7 +110,7 @@ Under _FPGA_:
 [[images/My-first-DSP-design/setX1Const.png ]] 
 
 
-* Set the x32 constants you instantiate in your design. In this case we set _increment_ such that the 32 bit counter overflows every second. since the internal clock operates at 125 MHz, we set increment to _2^32/125000000_
+* Set the x32 constants you instantiate in your design. In this case we set _increment_ such that the 32 bit counter overflows every second. Since the internal clock operates at 125 MHz, we set increment to _2^32/125000000_.
 
 [[images/My-first-DSP-design/setX32Const.png ]]
 

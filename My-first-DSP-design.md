@@ -1,5 +1,8 @@
 Let's get started with a simple DSP design, which blinks the 8 LEDs your the Redpitaya. 
 
+[[images/My-first-DSP-design/redpitaya.gif]]
+
+
 ### Start the Python GUI  
 * Open the terminal / command line tool (if you have installed Anaconda on Windows, please use the Anaconda Navigator).
 * Navigate to the directory _Canvas/Python_GUI_.

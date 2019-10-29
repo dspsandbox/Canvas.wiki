@@ -87,9 +87,21 @@ We now add the logic that returns the sign of the counter, a not gate and the LE
 * Under _SERVER_ verify that _Request NET/VHDL_ and _Request SYNTH/IMPL_ are checked.
 * Click _RUN SELECTED_.
 
-Since this design is already saved in the Canvas database, the whole procedure should not exceed 5s After successful completion the following Log message appears:
+Since this design is already saved in the Canvas database, the whole procedure should not exceed 5s. After successful completion the following Log message appears:
  
 [[images/My-first-DSP-design/serverRequest.png ]] 
 
+### FPGA requests
+Under _FPGA_:
 
+* Set the x1 constants you instantiate in your design. In this case we leave the constant named _clear_ equal to 0. 
+
+[[images/My-first-DSP-design/setX1Const.png ]] 
+
+
+* Set the x32 constants you instantiate in your design. In this case we set _increment_ such that the 32 bit counter overflows every second. since the internal clock operates at 125 MHz, we set increment to _2^32/125000000_
+
+[[images/My-first-DSP-design/setX32Const.png ]]
+
+* Verify that _Auto load after PS boot_ is set to _ON_. This option is used to automatically load constants and bitstream at boot (e.g. after a power failure).
 

@@ -1,6 +1,6 @@
 # x1 DSP modules 
 ### Constant
-* [[x1_constant]]
+* [[x1_const]]
 ### Logic
 * [[x1_and]]
 * [[x1_compareEqual]]

@@ -6,7 +6,7 @@ Logic OR gate.
 |---|---|---|---|
 |**in0**|Input|1 bit| |
 |**in1**|Input|1 bit| |
-|**out**|Output|1 bit|out=in0||in1 |
+|**out**|Output|1 bit|out=in0\|\|in1 |
 ### Pipeline latency (clk @ 125 MHz)
 1 clk cycle.
 ### VHDL

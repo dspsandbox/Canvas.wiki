@@ -1,4 +1,4 @@
-[[images/DSP-modules/x1_and.png]]
+[[images/DSP-modules/x1_compareEqual.png]]
 ### Description
 Logic COMPARE EQUAL gate.
 ### Ports
@@ -10,5 +10,5 @@ Logic COMPARE EQUAL gate.
 ### Pipeline latency (clk @ 125 MHz)
 1 clk cycle.
 ### VHDL
-[x1_and.vhd](https://github.com/dspsandbox/Canvas/tree/master/Zynq_7010/Zynq_PL/Canvas.srcs/sources_1/imports/Canvas/x1_and.vhd)
+[x1_compareEqual.vhd](https://github.com/dspsandbox/Canvas/tree/master/Zynq_7010/Zynq_PL/Canvas.srcs/sources_1/imports/Canvas/x1_compareEqual.vhd)
     

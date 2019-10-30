@@ -5,7 +5,7 @@ Logic NOT gate.
 |Name|Direction|Width|Comment|
 |---|---|---|---|
 |**in**|Input|1 bit| |
-|**out**|Output|1 bit|out=not(in)|
+|**out**|Output|1 bit|out=!in|
 ### Pipeline latency (clk @ 125 MHz)
 1 clk cycle.
 ### VHDL

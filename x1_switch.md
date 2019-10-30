@@ -7,7 +7,7 @@ Logic SWITCH.
 |**in0**|Input|1 bit| |
 |**in1**|Input|1 bit| |
 |**sel**|Input|1 bit| |
-|**out**|Output|1 bit|out=out0 IF sel==0 <br>out=out1 OTHERWISE |
+|**out**|Output|1 bit|out=out0 IF sel==0 <br>out=out1 IF sel==1 |
 ### Pipeline latency (clk @ 125 MHz)
 1 clk cycle.
 ### VHDL

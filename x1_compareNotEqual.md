@@ -1,4 +1,4 @@
-[[images/DSP-modules/x1_compareEqual.png]]
+[[images/DSP-modules/x1_compareNotEqual.png]]
 ### Description
 Logic COMPARE NOT EQUAL gate.
 ### Ports

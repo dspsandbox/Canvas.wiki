@@ -1,12 +1,14 @@
 [[images/DSP-modules/x1_and.png]]
 ### Description
-And gate _out = in1 && in2_ 
+AND gate.
 ### Ports
-* _in0_ (input/1 bit)
-* _in1_ (input/1 bit)
-* _out_ (output/1 bit)
-### Pipeline latency
-1 clk.
+|Name|Direction|Width|Comment|
+|---|---|---|---|
+|**in0**|Input|1 bit| |
+|**in1**|Input|1 bit| |
+|**out**|Output|1 bit|out= in0 && in1|
+### Pipeline latency (clk @ 125 MHz)
+1 clk cycle.
 ### VHDL
 [x1_and.vhd](https://github.com/dspsandbox/Canvas/tree/master/Zynq_7010/Zynq_PL/Canvas.srcs/sources_1/imports/Canvas/x1_and.vhd)
     

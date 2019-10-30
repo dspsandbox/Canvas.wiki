@@ -1,4 +1,4 @@
-[[images/Components/x1_const.png]]
+[[images/DSP-modules/x1_const.png]]
 ### Description
 1 bit constant (adjustable over Canvas GUI). 
 ### Ports

@@ -5,7 +5,7 @@ Logic NOT gate.
 |Name|Direction|Width|Comment|
 |---|---|---|---|
 |**in**|Input|1 bit| |
-|**out**|Output|1 bit|out=1 IF i==0 <br>out=0 OTHERWISE|
+|**out**|Output|1 bit|out=1 IF in==0 <br>out=0 OTHERWISE|
 ### Pipeline latency (clk @ 125 MHz)
 1 clk cycle.
 ### VHDL

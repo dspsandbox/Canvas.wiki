@@ -4,8 +4,8 @@ Logic NOT gate.
 ### Ports
 |Name|Direction|Width|Comment|
 |---|---|---|---|
-|**in**|Input|1 bit| |
-|**out**|Output|1 bit|out= ! in |
+|**in**|Rx|1 bit| |
+|**out**|Tx|1 bit|out= ! in |
 ### Pipeline latency (clk @ 125 MHz)
 1 clk cycle.
 ### VHDL

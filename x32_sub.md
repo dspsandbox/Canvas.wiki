@@ -1,6 +1,6 @@
 [[images/DSP-modules/x32_sub.png]]
 ### Description
-SUBSTRACTION arithmetic with clear logic. Use [[x32_subNoOverflow]] to avoid overflow. 
+SUBTRACTION arithmetic with clear logic. Use [[x32_subNoOverflow]] to avoid overflow. 
 ### Ports
 |Name|Direction|Width|Comment|
 |---|---|---|---|

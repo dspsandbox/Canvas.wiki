@@ -8,4 +8,5 @@ Welcome to the DSPsandbox-Canvas wiki!
 * [[My first DSP design]] 
 
 ## Documentation
+* [[Pinout]]
 * [[DSP modules]]

@@ -1,6 +1,6 @@
 [[images/DSP-modules/x1_in.png]]
 ### Description
-Digital INPUT, see [[Pinout]].
+Digital INPUT (see [[Pinout]]).
 ### Ports
 |Name|Direction|Width|Comment|
 |---|---|---|---|

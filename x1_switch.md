@@ -4,10 +4,10 @@ Logic SWITCH.
 ### Ports
 |Name|Direction|Width|Comment|
 |---|---|---|---|
-|**in0**|Input|1 bit| |
-|**in1**|Input|1 bit| |
-|**sel**|Input|1 bit| |
-|**out**|Output|1 bit|out=out0 IF sel==0 <br>out=out1 IF sel==1 |
+|**in0**|Rx|1 bit| |
+|**in1**|Rx|1 bit| |
+|**sel**|Rx|1 bit| |
+|**out**|Tx|1 bit|out=out0 IF sel==0 <br>out=out1 IF sel==1 |
 ### Pipeline latency (clk @ 125 MHz)
 1 clk cycle.
 ### VHDL

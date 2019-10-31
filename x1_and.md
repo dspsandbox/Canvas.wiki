@@ -4,9 +4,9 @@ AND gate.
 ### Ports
 |Name|Direction|Width|Comment|
 |---|---|---|---|
-|**in0**|Sink|1 bit| |
-|**in1**|Sink|1 bit| |
-|**out**|Source|1 bit|out= in0 && in1|
+|**in0**|Rx|1 bit| |
+|**in1**|Rx|1 bit| |
+|**out**|Tx|1 bit|out= in0 && in1|
 ### Pipeline latency (clk @ 125 MHz)
 1 clk cycle.
 ### VHDL

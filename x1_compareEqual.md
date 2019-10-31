@@ -4,9 +4,9 @@ Logic COMPARE EQUAL gate.
 ### Ports
 |Name|Direction|Width|Comment|
 |---|---|---|---|
-|**in0**|Sink|1 bit| |
-|**in1**|Sink|1 bit| |
-|**out**|Source|1 bit|out=1 IF in0==in1 <br> out=0 OTHERWISE|
+|**in0**|Rx|1 bit| |
+|**in1**|Rx|1 bit| |
+|**out**|Tx|1 bit|out=1 IF in0==in1 <br> out=0 OTHERWISE|
 ### Pipeline latency (clk @ 125 MHz)
 1 clk cycle.
 ### VHDL

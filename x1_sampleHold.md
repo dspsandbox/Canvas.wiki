@@ -1,6 +1,6 @@
 [[images/DSP-modules/x1_sampleHold.png]]
 ### Description
-SAMPLE and HOLD. In sampling mode (_hold_ =0), the input port is continuously sampled and forwarded to the output port. In hold mode (_hold_ =1) the sampling stops and the output stays at the last sampled value.
+SAMPLE and HOLD. In sampling mode (_hold_=0), the input port is continuously sampled and forwarded to the output port. In hold mode (_hold_=1) the sampling stops and the output stays at the last sampled value.
 ### Ports
 |Name|Direction|Width|Comment|
 |---|---|---|---|
@@ -10,4 +10,4 @@ SAMPLE and HOLD. In sampling mode (_hold_ =0), the input port is continuously sa
 ### Pipeline latency (clk @ 125 MHz)
 2-256 clk cycles.
 ### VHDL
-[x1_delayVariable.vhd](https://github.com/dspsandbox/Canvas/tree/master/Zynq_7010/Zynq_PL/Canvas.srcs/sources_1/imports/Canvas/x1_delayVariable.vhd)
+[x1_sampleHold.vhd](https://github.com/dspsandbox/Canvas/tree/master/Zynq_7010/Zynq_PL/Canvas.srcs/sources_1/imports/Canvas/x1_sampleHold.vhd)

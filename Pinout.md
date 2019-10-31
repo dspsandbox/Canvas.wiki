@@ -9,5 +9,5 @@
  
 *Depends on STEMlab125 Board, see [here](https://www.redpitaya.com/f130/STEMlab-board).
 
-**Depends on HV jumper settings, see [here](https://redpitaya.readthedocs.io/en/latest/developerGuide/125-14/fastIO.html).
+**Depends on LV/HV jumpers settings, see [here](https://redpitaya.readthedocs.io/en/latest/developerGuide/125-14/fastIO.html).
 [[images/Pinout/pinout.png]]

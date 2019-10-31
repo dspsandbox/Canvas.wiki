@@ -1,4 +1,4 @@
-# x1 DSP modules 
+## x1 DSP modules 
 ### Constant
 * [[x1_const]]
 ### Logic
@@ -17,5 +17,6 @@
 * [[x1_delayVariable]]
 * [[x1_sampleHold]]
 
+## x32 DSP modules 
 
 

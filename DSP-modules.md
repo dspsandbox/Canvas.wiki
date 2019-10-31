@@ -30,9 +30,6 @@
 ### Constant
 * [[x32_const]]
 
-### Constant
-* [[x32_const]]
-
 ### DDS
 * [[x32_DDS]]
 

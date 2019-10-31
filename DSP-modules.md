@@ -44,8 +44,8 @@
 * [[x32_switch]]
 
 ### Port
-* [[x32_ADC(i)]]
-* [[x32_DAC(i)]]
+* [[x32_adc(i)]]
+* [[x32_dac(i)]]
 
 ### Timing
 * [[x32_delay1Clk]]

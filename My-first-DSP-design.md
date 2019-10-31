@@ -69,7 +69,7 @@ The first element we need is a counter. This is achieved as follows:
 * Move (_F7_) and wire (_F3_) them together as shown bellow:
 
 [[images/My-first-DSP-design/counterLTspice.png ]] 
-
+* (Optional). Have a look at the documentation of the instantiated [[DSP modules]].
 * (Optional). Assign an instance name to the _x32_const_ and _x1_const_ blocks. In the figure bellow we show how we set the instance name of the 32 bit constant to _increment_. Select the instance name to be visible. **IMPORTANT: Do ONLY change the InstName attribute**.
 
 [[images/My-first-DSP-design/setConstNameLTspice.png ]] 

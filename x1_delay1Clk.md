@@ -4,7 +4,7 @@
 ### Ports
 |Name|Direction|Width|Comment|
 |---|---|---|---|
-|**in0**|Rx|1 bit| |
+|**in**|Rx|1 bit| |
 |**out**|Tx|1 bit| |
 ### Pipeline latency (clk @ 125 MHz)
 1 clk cycle.

@@ -1,6 +1,6 @@
 [[images/DSP-modules/x1_out.png]]
 ### Description
-CMOS 3.3V OUTPUT.
+Digital OUTPUT (see [[Pinout]]).
 ### Ports
 |Name|Direction|Width|Comment|
 |---|---|---|---|

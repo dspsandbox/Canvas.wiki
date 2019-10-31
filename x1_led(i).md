@@ -1,6 +1,6 @@
 [[images/DSP-modules/x1_led.png]]
 ### Description
-Onboard LED.
+Onboard LED (see [[Pinout]]).
 ### Ports
 |Name|Direction|Width|Comment|
 |---|---|---|---|

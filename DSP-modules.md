@@ -19,22 +19,22 @@
 
 ## x32 DSP modules 
 ### Arithmetic
-*[[x32_add]]
-*[[x32_addNoOverflow]]
-*[[x32_sub]]
-*[[x32_subNoOverflow]]
-*[[x32_mult]]
-*[[x32_shiftL]]
-*[[x32_shiftR]]
+* [[x32_add]]
+* [[x32_addNoOverflow]]
+* [[x32_sub]]
+* [[x32_subNoOverflow]]
+* [[x32_mult]]
+* [[x32_shiftL]]
+* [[x32_shiftR]]
 
 ### Constant
-*[[x32_const]]
+* [[x32_const]]
 
 ### Constant
-*[[x32_const]]
+* [[x32_const]]
 
 ### DDS
-*[[x32_DDS]]
+* [[x32_DDS]]
 
 ### Logic
 * [[x32_compareEqual]]

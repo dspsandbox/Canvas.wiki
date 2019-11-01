@@ -1,6 +1,6 @@
 [[images/DSP-modules/x32_delayVariable.png]]
 ### Description
-Variable DELAY based on a 256 elements ring buffer. When _clr=1_, the input to the ring buffer and the output port are both set to 0 . Note that, 256 clk cycles with _clr=1_ are required to fully clear the ring buffer.
+Variable DELAY based on a 256 elements ring buffer. When _clr=1_, the input to the ring buffer and the output port are both set to 0 . Note that 256 clk cycles with _clr=1_ are required to fully clear the ring buffer.
 ### Ports
 |Name|Direction|Width|Comment|
 |---|---|---|---|

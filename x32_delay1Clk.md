@@ -9,4 +9,4 @@
 ### Pipeline latency (clk @ 125 MHz)
 1 clk cycle.
 ### VHDL
-[x1_delay1Clk.vhd](https://github.com/dspsandbox/Canvas/tree/master/Zynq_7010/Zynq_PL/Canvas.srcs/sources_1/imports/Canvas/x32_delay1Clk.vhd)
+[x32_delay1Clk.vhd](https://github.com/dspsandbox/Canvas/tree/master/Zynq_7010/Zynq_PL/Canvas.srcs/sources_1/imports/Canvas/x32_delay1Clk.vhd)

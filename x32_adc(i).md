@@ -6,4 +6,4 @@ Analog-to-digital converter, ADC(i) (see [[Pinout]]). The 10/14 bit are converte
 |---|---|---|---|
 |**ADC(i)**|Tx|32 bit| |
 ### VHDL
-[ADC_core.vhd](https://github.com/dspsandbox/Canvas/blob/master/Zynq_7010/Zynq_PL/Canvas.srcs/sources_1/imports/Canvas/ADC_core.vhd).
+[convertType_32_14.vhd](https://github.com/dspsandbox/Canvas/blob/master/Zynq_7010/Zynq_PL/Canvas.srcs/sources_1/imports/Canvas/convertType_32_14%20.vhd).

@@ -6,6 +6,7 @@ Variable DELAY.
 |---|---|---|---|
 |**in**|Rx|32 bit| |
 |**delay**|Rx|32 bit| Min: 2 <br>Max: 256  |
+|**clr**|Tx|1 bit| |
 |**out**|Tx|32 bit| |
 ### Pipeline latency (clk @ 125 MHz)
 2-256 clk cycles.

@@ -4,8 +4,8 @@ Variable DELAY based on a 256 elements ring buffer. When _clr=1_, the input to t
 ### Ports
 |Name|Direction|Width|Comment|
 |---|---|---|---|
-|**in**|Rx|32 bit| |
-|**delay**|Rx|1 bit| Min: 2 <br>Max: 256  |
+|**in**|Rx|1 bit| |
+|**delay**|Rx|32 bit| Min: 2 <br>Max: 256  |
 |**clr**|Tx|1 bit| |
 |**out**|Tx|1 bit|out=RING_BUFFER_OUT IF clr==0 <br> out=0 IF clr==1 |
 ### Pipeline latency (clk @ 125 MHz)

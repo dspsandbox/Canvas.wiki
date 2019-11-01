@@ -6,7 +6,7 @@ SHIFT LEFT arithmetic.
 |Name|Direction|Width|Comment|
 |---|---|---|---|
 |**in0**|Rx|32 bit| |
-|**shiftL**|Rx|32 bit| |
+|**shiftL**|Rx|32 bit|Min: 0 <br> Max: 31  |
 |**out**|Tx|32 bit|out=(in<<shiftL)|
 ### Pipeline latency (clk @ 125 MHz)
 1 clk cycle.

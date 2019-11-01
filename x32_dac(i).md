@@ -1,6 +1,6 @@
 [[images/DSP-modules/x32_DAC.png]]
 ### Description
-Digital-to-analog converter, DAC(i) (see [[Pinout]]). The 10/14 most significant bits (MSB) of the input port are used to program the DAC. 
+Digital-to-analog converter, DAC(i) (see [[Pinout]]). The 10/14 most significant bits (MSB) of the input port are used to program the corresponding DAC. 
 ### Ports
 |Name|Direction|Width|Comment|
 |---|---|---|---|

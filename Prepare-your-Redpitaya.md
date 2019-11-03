@@ -1,4 +1,4 @@
-If you are already using your Redpitaya STEMLab 125 board, you can omit the first two steps of this section.
+If you are already using your Redpitaya STEMLab 125 board, you can jump to the last item of this section.
 
 If this is the first time you are using a Rediptaya STEMLab 125 board, please follow the steps bellow:
 * Prepare the USB power supply, ethernet cable and SD card. See [here](https://redpitaya.readthedocs.io/en/latest/quickStart/needs.html).(https://redpitaya.readthedocs.io/en/latest/quickStart/needs.html).

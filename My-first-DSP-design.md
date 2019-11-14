@@ -1,5 +1,5 @@
 Let's get started with a simple DSP design, which blinks the 8 LEDs your the Redpitaya. 
-
+ 
 [[images/My-first-DSP-design/redpitaya.gif]]
 
 

@@ -110,7 +110,7 @@ Under _FPGA_:
 [[images/My-first-DSP-design/setX1Const.png ]] 
 
 
-* Set the x32 constants you instantiate in your design. In this case we set _increment_ such that the 32 bit counter overflows every second. Since the internal clock operates at 125 MHz, we set increment to _2^32/125000000_.
+* Set the x32 constants. In this case we set _increment_ such that the 32 bit counter overflows after 1s. Since the internal clock operates at 125 MHz, we set increment to _2^32/125000000_.
 
 [[images/My-first-DSP-design/setX32Const.png ]]
 

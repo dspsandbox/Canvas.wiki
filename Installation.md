@@ -12,11 +12,17 @@ This project requires 3 side libraries, which are not part of the Python Standar
 
 The required side libraries and corresponding _pip_ commands are:  
 * **Numpy** (already included in the Anaconda 2 and the Anaconda 3 distributions):  
- _pip install numpy_
+ ```bash
+pip install numpy
+```
 * **PyQt5** (already included in the Anaconda 3 distribution):  
-_pip install PyQt5_
+ ```bash
+pip install
+```
 * **Paramiko** (not included in any Anaconda distribution):  
-_pip install paramiko_
+```
+pip install paramiko
+```
 
 
 

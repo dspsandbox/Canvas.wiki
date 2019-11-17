@@ -1,7 +1,8 @@
-Let's get started with a simple DSP design, which blinks the 8 LEDs your the Redpitaya. 
+Let's get started with a simple DSP design, which blinks the 8 LEDs of your the Redpitaya. 
  
 [[images/My-first-DSP-design/redpitaya.gif]]
 
+> This tutorial assumes that you have installed, registered and configured the DSPsandbox-Canvas environment (see [First steps...](https://github.com/dspsandbox/Canvas/wiki)).  
 
 ### Start the Python GUI  
 * Open the terminal / command line tool (if you have installed Anaconda on Windows, please use the Anaconda Navigator).

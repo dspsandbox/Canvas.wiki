@@ -131,7 +131,7 @@ After successful completion the following Log message appears:
 
 ### Power down/reboot
 
-If needed, you can us the GUI to reboot your Redpitaya. Under _FPGA_, click _Reboot_ and please wait until the following Log message appears:
+If needed, you can use the Python GUI to reboot your Redpitaya. Under _FPGA_, click _Reboot_ and please wait until the following Log message appears:
 
 [[images/My-first-DSP-design/reboot.png ]] 
 

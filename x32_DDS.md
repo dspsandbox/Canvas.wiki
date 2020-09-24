@@ -11,9 +11,9 @@ See [Xilinx DDS Compiler](https://www.xilinx.com/support/documentation/ip_docume
 ### Ports
 |Name|Direction|Width|Comment|
 |---|---|---|---|
-|**pInc**|Tx|32 bit|Phase increment|
-|**pOff**|Tx|32 bit|Phase offset|
-|**resync**|Tx|1 bit| RUNNING_PHASE IF resync==0  <br> RESET_PHASE IF resync==1 <br> |
+|**pInc**|Rx|32 bit|Phase increment|
+|**pOff**|Rx|32 bit|Phase offset|
+|**resync**|Rx|1 bit| RUNNING_PHASE IF resync==0  <br> RESET_PHASE IF resync==1 <br> |
 |**cos**|Tx|32 bit| cos(p) |
 |**sin**|Tx|32 bit| sin(p) |
 

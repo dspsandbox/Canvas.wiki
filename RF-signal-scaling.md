@@ -19,7 +19,22 @@ A documentation of all the available DPS modules is available (here)[https://git
 ### Requesting NET/VHDL and SYNTH/IMPL
 Once the design is completed, we use the Python GUI (_SERVER _tag) in order to convert your design into a synthesizable VHDL and request its synthesis/implementation on a remote server. 
 
-[[images/RF-signal-scaling/gui1.PNG]]
+![test](https://github.com/dspsandbox/canvas/wiki/images/RF-signal-scaling/gui1.PNG | width=300)
 
+### Configuring the x1/x32 constants
+We configure the x1 and x32 constants under the _FPGA_ tag. 
 
+#### x1 const
+<img src="https://github.com/dspsandbox/canvas/wiki/images/RF-signal-scaling/gui2.PNG" width="600">
 
+#### x32 const
+<img src="https://github.com/dspsandbox/canvas/wiki/images/RF-signal-scaling/gui3.PNG" width="600">
+
+The output signals are (in units of V):
+* _out1 = 0.1 + 0.314 * in1_
+* _out2 = -0.1 - 3 * in2_
+
+Note that for _out2_ we have used a combination of [mult[32]](https://github.com/dspsandbox/Canvas/wiki/x32_mult) and [shiftL[32]](https://github.com/dspsandbox/Canvas/wiki/x32_shiftL) to achieve a scaling factor greater than 1. 
+
+### Final remark
+The design is ready to go! If additionally you would like your Redpitaya to automatically deploy it after boot, make sure you have selected the _Auto load after PS boot_ option within the Python GUI.  

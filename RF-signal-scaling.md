@@ -3,10 +3,10 @@ Amplification, attenuation and control of the RF offset are three of the most co
 
 In this tutorial we present a simple DSPsandbox-Cavas project that performs RF scaling between the RF input and outputs of your Redpitaya board. The different scaling parameters are adjustable during operation through the Python GUI. 
 
-**NOTE:** This document assumes that the user has some prior experience in using DSPsandbox-Canvas. If this is not the case, please have a look at 
-(My first DSP design)[https://github.com/dspsandbox/Canvas/wiki/My-first-DSP-design].
+**NOTE:** _This document assumes that the user has some prior experience in using DSPsandbox-Canvas. If this is not the case, please have a look at 
+[My first DSP design](https://github.com/dspsandbox/Canvas/wiki/My-first-DSP-design)._
 ### Building the scaling design
-A documentation of all the available DPS modules is available (here)[https://github.com/dspsandbox/Canvas/wiki/DSP-modules]. The modules used in this design are:
+A documentation of all the available DPS modules is available [here](https://github.com/dspsandbox/Canvas/wiki/DSP-modules). The modules used in this design are:
 * [ADC[32]](https://github.com/dspsandbox/Canvas/wiki/x32_adc%28i%29)
 * [DAC[32]](https://github.com/dspsandbox/Canvas/wiki/x32_dac%28i%29)
 * [add[32]](https://github.com/dspsandbox/Canvas/wiki/x32_addNoOverflow)
@@ -19,7 +19,7 @@ A documentation of all the available DPS modules is available (here)[https://git
 ### Requesting NET/VHDL and SYNTH/IMPL
 Once the design is completed, we use the Python GUI (_SERVER _tag) in order to convert your design into a synthesizable VHDL and request its synthesis/implementation on a remote server. 
 
-![test](https://github.com/dspsandbox/canvas/wiki/images/RF-signal-scaling/gui1.PNG | width=300)
+<img src="https://github.com/dspsandbox/canvas/wiki/images/RF-signal-scaling/gui1.PNG" width="600">
 
 ### Configuring the x1/x32 constants
 We configure the x1 and x32 constants under the _FPGA_ tag. 

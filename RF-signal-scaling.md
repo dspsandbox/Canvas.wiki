@@ -37,4 +37,4 @@ The output signals are (in units of V):
 Note that for _out2_ we have used a combination of [mult[32]](https://github.com/dspsandbox/Canvas/wiki/x32_mult) and [shiftL[32]](https://github.com/dspsandbox/Canvas/wiki/x32_shiftL) to achieve a scaling factor greater than 1. 
 
 ### Final remark
-The design is ready to go! If additionally you would like your Redpitaya to automatically deploy it after boot, make sure you have selected the _Auto load after PS boot_ option within the Python GUI.  
+The design is ready to go! It can be automatically deployed after boot by selecting the _Auto load after PS boot_ option within your Python GUI.  

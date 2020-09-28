@@ -6,5 +6,5 @@ CONSTANT (adjustable over Canvas GUI).
 |---|---|---|---|
 |**const**|Tx|32 bit| |
 ### VHDL
-Part of [DPS_core.vhd](https://github.com/dspsandbox/Canvas/tree/master/Zynq_7010/Zynq_PL/Canvas.srcs/sources_1/imports/Canvas/DSP_core.vhd).
+Part of [DSP_core.vhd](https://github.com/dspsandbox/Canvas/tree/master/Zynq_7010/Zynq_PL/Canvas.srcs/sources_1/imports/Canvas/DSP_core.vhd).
     

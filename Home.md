@@ -11,7 +11,7 @@ Welcome to the DSPsandbox-Canvas wiki!
 * [[Pinout]]
 * [[DSP modules]]
 
-## Tutorials
+## Tutorials & Examples
 * [[My first DSP design]] 
 * [[RF signal scaling]]
 * [[Simultaneous amplitude and phase modulation]]

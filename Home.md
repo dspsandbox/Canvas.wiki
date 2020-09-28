@@ -14,4 +14,4 @@ Welcome to the DSPsandbox-Canvas wiki!
 ## Tutorials
 * [[My first DSP design]] 
 * [[RF signal scaling]]
-* [[Simultaneous amplitude and frequency modulation]]
+* [[Simultaneous amplitude and phase modulation]]

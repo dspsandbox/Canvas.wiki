@@ -16,7 +16,7 @@ A documentation of all the available DPS modules is available [here](https://git
 
 ### Operation of the ampl & phase modulation design
 * _ADC1_ provides the phase modulation (_ADC1=[-1V,+1V]_ ---> _phase=[-PI rad, +PI rad]_)
-* _ADC2_ provides the ampolitude modulation (_ADC2=[-1V,+1V]_ ---> _ampl=[-1V, 1V]_)
+* _ADC2_ provides the amplitude modulation (_ADC2=[-1V,+1V]_ ---> _ampl=[-1V, 1V]_)
 * _IN0_ is an external (active high) phase reset for the DDS core. We additionally use it to clear the multipliers of the designs.
 * _DAC1_/_DAC2_ are the modulated SIN/COS output waveforms. 
 * The carrier frequency is adjusted through the 32 bit constant _pInc_. The relation between _pInc_ and the DDS frequency is explained in the [DDS[32] documentation](https://github.com/dspsandbox/Canvas/wiki/x32_DDS).

@@ -1,7 +1,7 @@
 ### Introduction
 Amplification, attenuation and control of the RF offset are three of the most common RF scaling transformations. These are often achieved through [simple operation amplifier circuits](https://www.electronics-tutorials.ws/opamp/op-amp-building-blocks.html), where the particular amplification, attenuation or offset are typically defined by the resistors used in the design. 
 
-In this tutorial we present a simple DSPsandbox-Cavas project that performs RF scaling between the RF input and outputs of your Redpitaya board. The different scaling parameters are adjustable during operation through the Python GUI. 
+In this example we present a simple DSPsandbox-Cavas project that performs RF scaling between the RF input and outputs of your Redpitaya board. The different scaling parameters are adjustable during operation through the Python GUI. 
 
 **NOTE:** _This document assumes that the user has some prior experience in using DSPsandbox-Canvas. If this is not the case, please have a look at 
 [My first DSP design](https://github.com/dspsandbox/Canvas/wiki/My-first-DSP-design)._

@@ -11,4 +11,5 @@ A documentation of all the available DPS modules is available [here](https://git
 * [DDS[32]](https://github.com/dspsandbox/Canvas/wiki/x32_DDS)
 * [mult[32]](https://github.com/dspsandbox/Canvas/wiki/x32_mult)
 * [const[32]](https://github.com/dspsandbox/Canvas/wiki/x32_const)
- [[images/Simultaneous-amplitude-and-phase-modulation/scaling.PNG]]
+
+ [[images/Simultaneous-amplitude-and-phase-modulation/design.PNG]]

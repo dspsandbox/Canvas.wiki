@@ -4,7 +4,7 @@ DIRECT DIGITAL SYNTHESIZER (DDS). Sine and Cosine generation with amplitude reso
 
 The phase (_p_) of the cosine and sine waves reads:  
 _p=2\*PI\*(pOff+pInc\*i)/2^32_.............IF _resync_==0,  
-_p=2\*PI\*(pOff)/2^32_ ........................IF _resync_==1,  
+_p=2\*PI\*(pOff)/2^32_............................IF _resync_==1,  
 where _i_ is the number of clk cycles since the _resync_ port is 0. 
 
 See [Xilinx DDS Compiler](https://www.xilinx.com/support/documentation/ip_documentation/dds_compiler/v6_0/pg141-dds-compiler.pdf) for further information on the backend.

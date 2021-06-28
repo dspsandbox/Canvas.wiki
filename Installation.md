@@ -17,7 +17,7 @@ pip install numpy
 ```
 * **PyQt5** (already included in the Anaconda 3 distribution):  
  ```bash
-pip install
+pip install PyQt5
 ```
 * **Paramiko** (not included in any Anaconda distribution):  
 ```
